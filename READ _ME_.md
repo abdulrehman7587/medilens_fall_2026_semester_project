@@ -32,6 +32,8 @@ Put your Groq key in `.env` before running. Never upload `.env` to GitHub.
 MediLens AI gives educational information only. It cannot diagnose or treat. Always talk to a qualified doctor about your results.
 ---
 
+
+
 ## 👥 Project Team – MediLens AI
 
 We are a team of 8 members working together to develop MediLens AI.
