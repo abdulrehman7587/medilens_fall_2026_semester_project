@@ -30,3 +30,22 @@ Put your Groq key in `.env` before running. Never upload `.env` to GitHub.
 
 ## Disclaimer
 MediLens AI gives educational information only. It cannot diagnose or treat. Always talk to a qualified doctor about your results.
+---
+
+## 👥 Project Team – MediLens AI
+
+We are a team of 8 members working together to develop MediLens AI.
+            
+
+| Roll No | Name |
+|---|---|
+| F25BARIN1M01280 | Abdul Rehman Asghar |
+| F25BARIN1M01268 | Saim Ali |
+| F25BARIN1M01256 | Azaan Akram |
+| F25BARIN1M01276 | Mohib Asad |
+| F25BARIN1M01259 | Muhammad Usman Ghani |
+| F25BARIN1M01247 | Zain Abubakar |
+| F25BARIN1M01188 | Ayesha Asghar |
+| F25BARIN1M01194 | Tehreem Aslam |
+
+---
